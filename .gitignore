@@ -4,4 +4,4 @@ node_modules/
 __pycache__/
 dist/
 .DS_Store
-internal/
+local-dev-files/
